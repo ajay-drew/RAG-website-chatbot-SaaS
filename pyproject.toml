@@ -1,0 +1,15 @@
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "e2e: mark end-to-end tests",
+    "supabase: tests requiring Supabase connectivity",
+]
+[project]
+name = "rag-website-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
